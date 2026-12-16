@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Knowledge Base — Query Optimization Demo</title>
+    <style>
+        body { font-family: system-ui, sans-serif; margin: 2rem; line-height: 1.5; }
+        .card { border: 1px solid #ddd; border-radius: 8px; padding: 1rem 1.25rem; max-width: 640px; }
+        a { color: #0b57d0; }
+    </style>
+</head>
+<body>
+    <h1>Knowledge Base API — Week 2 ORM &amp; Optimization</h1>
+    <div class="card">
+        <p>Compare SQL query counts in Django Debug Toolbar for {{ limit }} documents:</p>
+        <ul>
+            <li><a href="{% url 'documents:unoptimized_list' %}">Unoptimized View (N+1 Problem)</a></li>
+            <li><a href="{% url 'documents:optimized_list' %}">Optimized View (select_related + prefetch_related)</a></li>
+            <li><a href="/admin/">Django Admin</a></li>
+        </ul>
+    </div>
+</body>
+</html>

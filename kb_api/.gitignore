@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# Python / Virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local SQLite fallback (if ever created)
+db.sqlite3
+
+# Static / Media builds
+staticfiles/
+media/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
